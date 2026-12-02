@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Lantern",
+    "slug": "lantern-local",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#08111f"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.lantern.local",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Lantern connects to the local engine running on your Mac.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoadsInLocalNetworking": true
+        }
+      }
+    },
+    "plugins": [],
+    "extra": {
+      "engineUrl": "http://YOUR-MAC-LOCAL-IP:8765"
+    }
+  }
+}
